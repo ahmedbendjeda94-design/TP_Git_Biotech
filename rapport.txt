@@ -1,0 +1,27 @@
+Using Git and GitHub in Scientific Projects
+
+Git is an essential version control tool that allows saving all project modifications.
+In this TP, I learned how to create a repository, manage files, and make commits.
+
+Git is useful because:
+- It saves history of all changes
+- Facilitates teamwork
+- Prevents work loss
+
+What I learned in this TP:
+- Connecting Google Colab with GitHub
+- Using basic Git commands
+- Managing projects in an organized way
+
+
+Biotechnology Project Idea: Biological Products Quality Monitoring System
+
+I would like to use Git to manage a project related to developing a quality monitoring system 
+for biological products such as vaccines and biologics. The project will include:
+
+- Programming code for quality data analysis
+- Documentation of testing protocols
+- Test results and standards
+- Follow-up and improvement reports
+
+Git will help track all modifications in quality protocols and keep safe copies of data.
